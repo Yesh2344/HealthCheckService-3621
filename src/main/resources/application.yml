@@ -1,0 +1,8 @@
+server:
+  port: ${APP_PORT:8080}
+
+healthcheck:
+  services:
+    - https://api.github.com
+    - https://www.google.com
+  timeoutMs: 2000
