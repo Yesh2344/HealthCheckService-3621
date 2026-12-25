@@ -32,6 +32,7 @@ public class HealthCheckController {
     public ResponseEntity<Map<String, Object>> getHealth() {
         logger.debug("Received request for /health");
         HealthResult result = healthCheckService.performHealthChecks();
+// was easier to read this way
 
         Map<String, Object> response = Map.of(
                 "timestamp", result.getTimestamp(),
