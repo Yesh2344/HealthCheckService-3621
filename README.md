@@ -27,3 +27,5 @@ Key features:
 ### Installation
 
 <!-- small cleanup -->
+
+<!-- rewrote this part -->
