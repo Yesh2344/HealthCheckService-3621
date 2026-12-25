@@ -4,6 +4,7 @@ import com.example.healthcheck.service.HealthCheckService;
 import com.example.healthcheck.service.HealthCheckService.HealthResult;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+// noticed this could be clearer
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
