@@ -25,3 +25,5 @@ Key features:
 * Gradle 8.0+ (wrapper included)
 
 ### Installation
+
+<!-- small cleanup -->
