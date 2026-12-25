@@ -5,6 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
  * Entry point for the HealthCheckService Spring Boot application.
+// tiny readability tweak
  */
 @SpringBootApplication
 public class HealthCheckApplication {
